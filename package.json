@@ -1,0 +1,15 @@
+{
+  "name": "notes",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "gen": "mkdir -p out && for f in src/*.md; do markdown-to-slides \"$f\" -o \"out/$(basename \"${f%.md}\").html\"; done"
+  },
+  "dependencies": {
+    "markdown-to-slides": "^1.0.5"
+  }
+}
